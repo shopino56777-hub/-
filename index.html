@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معاد زركف الزامل </title>❤</title>
+  <style>
+    body {
+      font-family: "Tahoma", sans-serif;
+      background: radial-gradient(circle at top left, #78e876, #39b819);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+      direction: rtl;
+      text-align: center;
+    }
+
+    /* بطاقة المحتوى */
+    .container {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 40px;
+      border-radius: 30px;
+      box-shadow: 0 0 40px rgb(194, 6, 6);
+      max-width: 520px;
+     
+      z-index: 2;
+      position: relative;
+    }
+
+    /* الاسم في الأعلى */
+    .signature {
+      position: absolute;
+      top: -80px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(90deg, #ff9ebb, #ff4d6d);
+      color: white;
+      font-weight: bold;
+      font-size: 20px;
+      padding: 10px 25px;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(255, 77, 109, 0.5);
+      border: 3px double white;
+    }
+
+    .heart {
+      font-size: 90px;
+      color: #ff2e63;
+      animation: pulse 1.5s infinite;
+    }
+
+    h1 {
+      color: #0501e1;
+      font-size: 30px;
+      margin: 10px 0;
+    }
+
+    h1 span {
+      color: #3014ad;
+    }
+
+    p {
+      color: #444;
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    button {
+      background: linear-gradient(90deg, #ff4d6d, #ff758f);
+      border: none;
+      color: white;
+      font-size: 18px;
+      padding: 12px 30px;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 10px rgba(255, 77, 109, 0.4);
+    }
+
+    button:hover {
+      transform: scale(1.08);
+      background: linear-gradient(90deg, #ff3366, #ff99aa);
+      box-shadow: 0 0 20px rgba(255, 77, 109, 0.6);
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes popIn {
+      0% { transform: scale(0.5); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* القلوب الصغيرة في الخلفية */
+    .floating-heart {
+      position: absolute;
+      color: #ffe100;
+      font-size: 20px;
+      opacity: 0.7;
+      animation: floatUp 2s linear infinite;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(100vh) scale(1); opacity: 1; }
+      100% { transform: translateY(-10vh) scale(0.3); opacity: 0; }
+    }
+
+    /* الرسالة الكبيرة */
+    .big-message {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      font-size: 35px;
+      color: #fff;
+      text-shadow: 2px 2px 10px #ffffff;
+      z-index: 10;
+      animation: fadeIn 1s forwards;
+    }
+
+    .big-message.hidden {
+      display: none;
+    }
+
+    /* إطار الرسالة الكبيرة */
+    .message-frame {
+      border: 6px double #fff;
+      border-radius: 30px;
+      padding: 40px 60px;
+      background: rgba(90, 198, 24, 0.7);
+      box-shadow: 0 0 30px rgba(255, 255, 255, 0.4);
+      text-align: center;
+    }
+
+    .big-message button {
+      background: white;
+      color: #5cff4d;
+      font-size: 20px;
+      padding: 10px 25px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+
+    .big-message button:hover {
+      background: #16c674;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* النجوم الصغيرة */
+    .star {
+      position: absolute;
+      color: #fff;
+      font-size: 10px;
+      animation: twinkle 2s infinite ease-in-out;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; transform: scale(0.8); }
+      50% { opacity: 1; transform: scale(1.4); }
+    }
+
+    /* الأزهار */
+    .flower {
+      position: absolute;
+      font-size: 22px;
+      animation: fall 8s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(-10vh) rotate(0deg); }
+      100% { transform: translateY(110vh) rotate(360deg); }
+    }
+    .ser {
+      background: white;
+      color: #5cff4d;
+      font-size: 50px;
+      padding: 13px 24px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: 0.3s; 
+     text-align: center;
+     box-shadow: 0 0 40px #78e876;
+
+
+    }
+    .wo {
+       background: white;
+      color: #5cff4d;
+      font-size: 50px;
+      padding: 13px 24px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      margin-top: 300px;
+      align-items: center;
+      margin-bottom:7.4cm;
+      position: fixed;
+      transition: 0.3s; 
+     text-align: center;
+     box-shadow: 0 0 40px #78e876;
+     margin-left: 521px;
+     
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="signature">🌹  سفيان العمودي 🌹</div>
+    <div class="heart">🌹</div>
+    <h1>  اشطير اناك زركف <span</span></h1>
+    <p>لقحبا يضني زركف زمل</p>
+    <button onclick="showLove()">اضغط هنا يا زركف </button>
+  </div>
+
+  <!-- الرسالة الكبيرة -->
+  <div id="bigMessage" class="big-message hidden">
+    <div class="message-frame">
+      <div>🌹 زركف الزمل صافي🌹</div>
+      <div style="margin-top:10px;">   زركف اقراي زمل تفوو 💖</div>
+      <div>    اشطير اناك صافي امعاد 💫</div>
+      <div>زركف الكلب الحلوف </div>ة 🤍</div>
+      <button onclick="hideLove()">تقود 💕</button>
+    </div>
+  </div>
+  <img src="soss.jpg" alt="" class="ser">
+  <img src="soss.jpg" alt="" class="wo">
+
+  <script>
+    // إنشاء القلوب المتطايرة
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "floating-heart";
+      heart.textContent = "❤";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = Math.random() * 25 + 10 + "px";
+      heart.style.animationDuration = 3 + Math.random() * 5 + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 7000);
+    }
+    setInterval(createHeart, 200);
+
+    // إنشاء النجوم الصغيرة
+    function createStar() {
+      const star = document.createElement("div");
+      star.className = "star";
+      star.textContent = "✦";
+      star.style.left = Math.random() * 100 + "vw";
+      star.style.top = Math.random() * 100 + "vh";
+      star.style.animationDuration = 1 + Math.random() * 2 + "s";
+      document.body.appendChild(star);
+      setTimeout(() => star.remove(), 3000);
+    }
+    setInterval(createStar, 400);
+
+    // إنشاء الأزهار المتساقطة
+    function createFlower() {
+      const flower = document.createElement("div");
+      flower.className = "flower";
+      const flowers = ["🌸", "🌺", "🌷", "🌼"];
+      flower.textContent = flowers[Math.floor(Math.random() * flowers.length)];
+      flower.style.left = Math.random() * 100 + "vw";
+      flower.style.animationDuration = 5 + Math.random() * 5 + "s";
+      document.body.appendChild(flower);
+      setTimeout(() => flower.remove(), 9000);
+    }
+    setInterval(createFlower, 500);
+
+    // إظهار الرسالة الكبيرة
+    function showLove() {
+      document.getElementById("bigMessage").classList.remove("hidden");
+    }
+
+    // إخفاؤها
+    function hideLove() {
+      document.getElementById("bigMessage").classList.add("hidden");
+    }
+  </script>
+</body>
+</html>
